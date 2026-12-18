@@ -1,6 +1,6 @@
 cask "klip" do
-  version "1.1.4"
-  sha256 "c913f3e83f4982b667a6649036e8d0d3e071b5e44b437b6d439f79b647240a6f"
+  version "1.2.0"
+  sha256 "b1232d649843c33ff3bfe82da2c1a8ab307f526d8a15b6e193cbe6328dcfccc7"
 
   url "https://github.com/thrxpt/Klip/releases/download/v#{version}/Klip-#{version}.dmg"
   name "Klip"
